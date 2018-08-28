@@ -3,9 +3,10 @@ Extend Drupal Link widdget and allows to set additional attributes on link.
  - Enables link to set for existing files link using IMCE file browser.
  - Support for both public (unmanaged files) and private files. 
  - Customize output of link display for link-text, title, class attributes with file variables properties.
- 
 
-![Link_ex](https://user-images.githubusercontent.com/39402077/40540850-8327d6fa-6011-11e8-899c-40bca0dd96a3.png)
+Link editing on page with LinkEx enabeleted
+![linkex-configuration-edit](https://user-images.githubusercontent.com/39402077/44727702-91286d80-aad2-11e8-9560-108eceac41a5.png)
+
 
 ## Configuration for LinkEx
 From Drupal admin navigate to:  Administration => Structure => Content types => <Content Type>
